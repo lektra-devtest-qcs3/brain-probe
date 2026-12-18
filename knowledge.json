@@ -1,0 +1,185 @@
+{
+ "pack": "probe-gov-pack",
+ "entries": [
+  {
+   "q": "health insurance",
+   "a": "Steps for health insurance (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "health insurance",
+   "a": "Steps for health insurance (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "health insurance",
+   "a": "Steps for health insurance (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "income tax",
+   "a": "Steps for income tax (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "income tax",
+   "a": "Steps for income tax (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "income tax",
+   "a": "Steps for income tax (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "national id",
+   "a": "Steps for national id (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "national id",
+   "a": "Steps for national id (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "national id",
+   "a": "Steps for national id (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "birth certificate",
+   "a": "Steps for birth certificate (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "birth certificate",
+   "a": "Steps for birth certificate (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "birth certificate",
+   "a": "Steps for birth certificate (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "passport renewal",
+   "a": "Steps for passport renewal (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "passport renewal",
+   "a": "Steps for passport renewal (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "passport renewal",
+   "a": "Steps for passport renewal (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "commercial registry",
+   "a": "Steps for commercial registry (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "commercial registry",
+   "a": "Steps for commercial registry (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "commercial registry",
+   "a": "Steps for commercial registry (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "ration card",
+   "a": "Steps for ration card (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "ration card",
+   "a": "Steps for ration card (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "ration card",
+   "a": "Steps for ration card (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "cash support pension",
+   "a": "Steps for cash support pension (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "cash support pension",
+   "a": "Steps for cash support pension (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "cash support pension",
+   "a": "Steps for cash support pension (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "property registration",
+   "a": "Steps for property registration (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "property registration",
+   "a": "Steps for property registration (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "property registration",
+   "a": "Steps for property registration (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "building permit",
+   "a": "Steps for building permit (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "building permit",
+   "a": "Steps for building permit (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "building permit",
+   "a": "Steps for building permit (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "power of attorney",
+   "a": "Steps for power of attorney (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "power of attorney",
+   "a": "Steps for power of attorney (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "power of attorney",
+   "a": "Steps for power of attorney (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "death certificate",
+   "a": "Steps for death certificate (ref 0): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "death certificate",
+   "a": "Steps for death certificate (ref 1): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  },
+  {
+   "q": "death certificate",
+   "a": "Steps for death certificate (ref 2): required documents, office, fees, processing time.",
+   "src": "probe-pack"
+  }
+ ]
+}
